@@ -15,9 +15,3 @@ Students in the JAMB Success Campus Programme by Community Digital Innovation Hu
 Note:
 
 - Students are only able to study with this version, that is after every question you get the correct answer if you want. There is no mock or practice section available yet.
-
-## Questions Generation
-
-How are the questions and answers gotten?
-
-Questions
