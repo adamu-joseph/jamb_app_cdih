@@ -80,10 +80,10 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "CDIH JAMB Study" },
+      { title: "JAMSUSS" },
       { name: "description", content: "Free, offline-ready subject study for CDIH JAMB Success Campus learners." },
       { name: "author", content: "Community Digital Innovation Hub" },
-      { property: "og:title", content: "CDIH JAMB Study" },
+      { property: "og:title", content: "JAMSUSS" },
       { property: "og:description", content: "Free, offline-ready subject study for CDIH JAMB Success Campus learners." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

@@ -13,7 +13,7 @@ import type { AnswerKey, QuestionCollection, StudyQuestion } from "@/lib/study-t
 export const Route = createFileRoute("/study/$collection")({
   head: ({ params }) => {
     const collectionName = params.collection.replaceAll("-", " ");
-    const title = `Study ${collectionName} | CDIH JAMB Study`;
+    const title = `Study ${collectionName} | JAMSUSS`;
     const description = "Read JAMB study questions, reveal answers when you’re ready, and review clear explanations.";
     return {
       meta: [

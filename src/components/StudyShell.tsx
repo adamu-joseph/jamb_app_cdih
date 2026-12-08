@@ -20,9 +20,9 @@ export function StudyShell({ children }: { children: ReactNode }) {
       <header className="border-b border-border bg-card">
         <div className="mx-auto flex min-h-16 w-full max-w-5xl items-center justify-between gap-3 px-4 md:px-8">
           <Link to="/" className="flex min-w-0 items-center gap-3 rounded-sm focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-ring">
-            <span className="brand-mark" aria-hidden="true">C</span>
+            <span className="brand-mark" aria-hidden="true">J</span>
             <span className="min-w-0">
-              <span className="block truncate text-sm font-bold text-foreground">CDIH JAMB Study</span>
+              <span className="block truncate text-sm font-bold text-foreground">JAMSUSS</span>
               <span className="block truncate text-xs text-muted-foreground">JAMB Success Campus</span>
             </span>
           </Link>

@@ -16,9 +16,9 @@ interface CollectionSummary {
 export const Route = createFileRoute("/subjects/")({
   head: () => ({
     meta: [
-      { title: "Choose a subject | CDIH JAMB Study" },
+      { title: "Choose a subject | JAMSUSS" },
       { name: "description", content: "Browse Mathematics, English Language, Chemistry, Physics, and Biology study collections." },
-      { property: "og:title", content: "Choose a subject | CDIH JAMB Study" },
+      { property: "og:title", content: "Choose a subject | JAMSUSS" },
       { property: "og:description", content: "Five JAMB subjects, with free study collections from CDIH." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },

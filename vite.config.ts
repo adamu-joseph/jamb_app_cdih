@@ -20,8 +20,8 @@ export default defineConfig({
         includeAssets: ["favicon.ico", "offline.html", "icons/cdih-192.png", "icons/cdih-512.png"],
         manifest: {
           id: "/",
-          name: "CDIH JAMB Study",
-          short_name: "CDIH Study",
+          name: "JAMSUSS",
+          short_name: "JAMSUSS",
           description: "Free, offline-ready JAMB study resources from Community Digital Innovation Hub.",
           start_url: "/",
           scope: "/",

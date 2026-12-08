@@ -6,9 +6,9 @@ import { StudyShell } from "@/components/StudyShell";
 export const Route = createFileRoute("/about")({
   head: () => ({
     meta: [
-      { title: "About CDIH JAMB Study | Community Digital Innovation Hub" },
-      { name: "description", content: "Learn about CDIH JAMB Study, a free learning initiative for students preparing for UTME." },
-      { property: "og:title", content: "About CDIH JAMB Study" },
+      { title: "About JAMSUSS | Community Digital Innovation Hub" },
+      { name: "description", content: "Learn about JAMSUSS, a free learning initiative for students preparing for UTME." },
+      { property: "og:title", content: "About JAMSUSS" },
       { property: "og:description", content: "Free education. Accessible learning. Better JAMB preparation." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
@@ -24,7 +24,7 @@ function AboutPage() {
       <p className="eyebrow mt-5">Community Digital Innovation Hub</p>
       <h1 className="mt-1 font-display text-3xl font-semibold">Learn to succeed in JAMB.</h1>
       <p className="mt-4 max-w-2xl text-base leading-7 text-muted-foreground">
-        CDIH JAMB Study is provided free of charge by the Community Digital Innovation Hub through the JAMB Success Campus Programme. It helps students prepare for the UTME with accessible study questions and explanations—without a subscription or student account.
+        JAMSUSS is provided free of charge by the Community Digital Innovation Hub through the JAMB Success Campus Programme. It helps students prepare for the UTME with accessible study questions and explanations—without a subscription or student account.
       </p>
 
       <div className="mt-8 grid gap-3 sm:grid-cols-3">

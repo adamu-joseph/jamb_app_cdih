@@ -18,9 +18,9 @@ interface CollectionSummary {
 export const Route = createFileRoute("/subjects/$subject")({
   head: ({ params }) => {
     const subject = getSubject(params.subject);
-    const title = subject ? `${subject.name} study collections | CDIH JAMB Study` : "Subject not found | CDIH JAMB Study";
+    const title = subject ? `${subject.name} study collections | JAMSUSS` : "Subject not found | JAMSUSS";
     const description = subject
-      ? `Browse ${subject.name} question collections and study at your own pace with CDIH JAMB Study.`
+      ? `Browse ${subject.name} question collections and study at your own pace with JAMSUSS.`
       : "Browse free JAMB study subjects from CDIH JAMB Success Campus.";
     return {
       meta: [

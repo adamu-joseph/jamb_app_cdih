@@ -18,9 +18,9 @@ interface InstallPromptEvent extends Event {
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
-      { title: "CDIH JAMB Study | Home" },
+      { title: "JAMSUSS | Home" },
       { name: "description", content: "Choose a JAMB subject and study free, clearly explained questions from CDIH JAMB Success Campus." },
-      { property: "og:title", content: "CDIH JAMB Study | Home" },
+      { property: "og:title", content: "JAMSUSS | Home" },
       { property: "og:description", content: "Free, focused JAMB study resources from Community Digital Innovation Hub." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary_large_image" },
